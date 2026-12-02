@@ -1,6 +1,6 @@
 {
   "name": "magpie-bocloud-auth",
-  "version": "0.1.0",
+  "version": "26.12.2-1",
   "description": "BoCloud (BoCoder) OpenAI-compatible provider plugin for Magpie",
   "type": "module",
   "main": "./index.mjs",
