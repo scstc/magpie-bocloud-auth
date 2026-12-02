@@ -17,6 +17,8 @@
 
 安装并启动 [Magpie 官方版本](https://usemagpie.ai/)，使用支持 OpenCode 供应商插件的版本。该插件已在 Windows 的 Magpie `0.1.5326` 上完成本地加载及界面验证。请向 BoCloud 获取你有权使用的 API Key。
 
+> **关于自动发现与登录：** 插件会自动发现 API Key 对应的模型，但目前不会自动读取本地已登录的 BoCoder 账号。即使本机已经安装并登录 BoCoder，也需要在 Magpie 中单独输入 API Key。未来如有官方授权或密钥导出接口，可考虑接入该接口。
+
 ### 2. 安装插件
 
 **图形界面：** 打开 Magpie，进入 **Plugins → Discover**，在安装输入框中填写以下 GitHub 规格：
